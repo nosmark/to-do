@@ -1,2 +1,2 @@
-# to-do
-to-do list script
+# to-do📑
+Just a simple to-do list script on python
